@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7ff">
+  <title>מגלים וממציאים — משחק טריוויה מדעי</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="מגלים וממציאים — דף הבית">
+        <span class="brand-icon" aria-hidden="true">✦</span>
+        <span>מגלים וממציאים</span>
+      </a>
+      <span class="header-tag">חושבים · מגלים · לומדים</span>
+    </header>
+
+    <section class="screen start-screen" id="start-screen" aria-labelledby="welcome-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span aria-hidden="true">🚀</span> מסע בין רעיונות גדולים</span>
+        <h1 id="welcome-title">מי גילה את<br><span class="gradient-text">הדבר הבא?</span></h1>
+        <p class="intro">יוצאים למסע בעקבות המצאות ותגליות ששינו את העולם. עשר שאלות קצרות, עובדות מפתיעות והרבה סקרנות.</p>
+        <div class="game-facts" aria-label="פרטי המשחק">
+          <span><span aria-hidden="true">🧠</span> 10 שאלות</span>
+          <span><span aria-hidden="true">⏱️</span> בקצב שלך</span>
+          <span><span aria-hidden="true">✨</span> לומדים תוך כדי</span>
+        </div>
+        <button class="button button-primary start-button" id="start-button" type="button">
+          מתחילים לגלות <span aria-hidden="true">←</span>
+        </button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="planet">💡</div>
+        <span class="float-icon float-one">⚛️</span>
+        <span class="float-icon float-two">🧪</span>
+        <span class="float-icon float-three">🔭</span>
+        <span class="spark spark-one">✦</span>
+        <span class="spark spark-two">✧</span>
+        <span class="art-caption">רעיונות קטנים,<br>שינויים ענקיים</span>
+      </div>
+    </section>
+
+    <section class="screen quiz-screen" id="quiz-screen" aria-labelledby="question-text" hidden>
+      <div class="quiz-topline">
+        <span class="quiz-label"><span aria-hidden="true">🧭</span> מסע התגליות</span>
+        <span class="score-pill"><span aria-hidden="true">⭐</span> ניקוד: <strong id="score">0</strong></span>
+      </div>
+      <div class="progress-section">
+        <div class="progress-copy">
+          <span id="question-count">שאלה 1 מתוך 10</span>
+          <span id="progress-percent">10%</span>
+        </div>
+        <div class="progress-track" role="progressbar" id="progress-bar" aria-label="התקדמות במשחק" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+
+      <article class="question-card">
+        <div class="question-kicker"><span aria-hidden="true">🔎</span> חושבים טוב לפני שבוחרים</div>
+        <h1 id="question-text" tabindex="-1"></h1>
+        <div class="answers" id="answers" role="group" aria-label="בחרו תשובה"></div>
+        <div class="feedback" id="feedback" role="status" aria-live="polite" hidden>
+          <span class="feedback-icon" id="feedback-icon" aria-hidden="true"></span>
+          <div>
+            <strong id="feedback-title"></strong>
+            <p id="feedback-text"></p>
+          </div>
+        </div>
+        <div class="question-actions">
+          <span class="choose-hint" id="choose-hint">בחרו את התשובה הנכונה</span>
+          <button class="button button-primary next-button" id="next-button" type="button" hidden>
+            לשאלה הבאה <span aria-hidden="true">←</span>
+          </button>
+        </div>
+      </article>
+      <p class="encouragement">כל תשובה היא הזדמנות לגלות משהו חדש <span aria-hidden="true">💜</span></p>
+    </section>
+
+    <section class="screen end-screen" id="end-screen" aria-labelledby="end-title" hidden>
+      <div class="result-badge" id="result-badge" aria-hidden="true">🏆</div>
+      <span class="eyebrow">המסע הושלם!</span>
+      <h1 id="end-title">איזה מסע של גילויים!</h1>
+      <p class="end-message" id="end-message"></p>
+      <div class="final-score">
+        <span>הניקוד שלך</span>
+        <strong><span id="final-score">0</span><small> / 10</small></strong>
+      </div>
+      <p class="end-note" id="end-note"></p>
+      <button class="button button-primary restart-button" id="restart-button" type="button">
+        משחקים שוב <span aria-hidden="true">↻</span>
+      </button>
+      <p class="footer-note">סקרנות היא ההמצאה הכי טובה שיש ✨</p>
+    </section>
+
+    <footer class="site-footer">
+      <span>נבנה לסקרנים ולסקרניות <span aria-hidden="true">💜</span></span>
+      <span>מדע מתחיל בשאלה טובה</span>
+    </footer>
+  </main>
+</body>
+</html>
